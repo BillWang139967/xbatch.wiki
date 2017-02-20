@@ -33,10 +33,12 @@ Usage:xb cmd
 ## 二次开发接口
 
 这种模式是为了可以方便二次开发
-
+```
 #/usr/bin/xb arch "commands"
-
+```
 如下
+```
 #/usr/bin/xb arch "date"
+```
 执行结果后会将所有机器得到的数据放到程序中的 output 变量中
 output 是个列表，output 中的每个元素也都是列表，元素的值为每个服务器获取到的值 
