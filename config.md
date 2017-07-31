@@ -15,6 +15,7 @@ locallhost===22===root===None===None
 #ssh-keygen -t rsa (连续三次回车,即在本地生成了公钥和私钥,不设置密码)
 #ssh-copy-id 127.0.0.1
 ```
+`注`: /etc/xbatch/hosts 第五列只有在`/etc/xbatch/xbatch.conf`中`Useroot=Y`时生效
 ## 配置登陆远端服务器方式
 > * (1)密码
 > * (2)密钥(promote)默认
