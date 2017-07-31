@@ -4,3 +4,4 @@ xbatch 是一个管理许多机器的工具。可以批量批量上传和下载�
 > * [配置](https://github.com/BillWang139967/xbatch/wiki/config)
 > * [使用说明](https://github.com/BillWang139967/xbatch/wiki/funtion)
 > * [应用](https://github.com/BillWang139967/xbatch/wiki/app)
+> * [todo](https://github.com/BillWang139967/xbatch/wiki/todo)
