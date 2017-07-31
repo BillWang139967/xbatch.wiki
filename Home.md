@@ -1,5 +1,11 @@
 xbatch 是一个管理许多机器的工具。可以批量批量上传和下载文件，运行脚本，修改文件和执行命令等。详细操作查看如下说明：
+## 功能说明
+> * 主机组分类
+> * 设置登陆远端主机的方式(密码/密钥)和跳转方式(比如使用普通用户登陆并跳转到root用户)
+> * 批量执行远端主机命令
+> * 批量上传或下载文件
 
+## 使用手册
 > * [安装](https://github.com/BillWang139967/xbatch/wiki/install)
 > * [配置](https://github.com/BillWang139967/xbatch/wiki/config)
 > * [使用说明](https://github.com/BillWang139967/xbatch/wiki/funtion)
