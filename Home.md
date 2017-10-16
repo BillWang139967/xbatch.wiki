@@ -2,7 +2,7 @@ xbatch 是一个管理许多机器的工具。可以批量批量上传和下载�
 ## 依赖说明
 > * paramiko
 > * pycrypto(paramiko依赖于pycrypto)
-> * python-devel 和 gcc(pycrypto依赖于此环境)
+> * python-devel 和 gcc(pycrypto依赖于此环境)---除centos6.5外其他系统需要连网安装
 ## 功能说明
 > * 主机组分类
 > * 设置登陆远端主机的方式(密码/密钥)和跳转方式(比如使用普通用户登陆并跳转到root用户)
