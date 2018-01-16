@@ -1,6 +1,11 @@
 ## 安装
+<!-- vim-markdown-toc GFM -->
+* [1 git 下载安装](#1-git-下载安装)
+* [2 curl 下载安装](#2-curl-下载安装)
 
-### git 下载安装
+<!-- vim-markdown-toc -->
+
+### 1 git 下载安装
 ```
 #git clone https://github.com/BillWang139967/xbatch.git
 #cd xbatch
@@ -13,7 +18,7 @@
 ```
 `注`:要更新此软件时，重新 clone 后，再此执行start.sh 就会更新此程序
 
-### curl 下载安装
+### 2 curl 下载安装
 ```
 #curl -o xbatch-master.zip https://codeload.github.com/BillWang139967/xbatch/zip/master
 #unzip xbatch-master.zip
