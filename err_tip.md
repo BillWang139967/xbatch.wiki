@@ -28,3 +28,21 @@ RSA host key for 192.168.1.157 has changed and you have requested strict checkin
 Host key verification failed.
 ```
 ~/.ssh/known_hosts 对应机器的 公钥发生变化，将此文件中的对应机器的记录删除即可
+
+### EOFError
+```
+Traceback (most recent call last):
+  File "/usr/bin/xb", line 231, in SSH_cmd_silent
+    ssh.connect(ip,port,username,pkey=key)
+  File "/opt/X_operations/X_batch/bin/paramiko/client.py", line 307, in connect
+    t.start_client()
+  File "/opt/X_operations/X_batch/bin/paramiko/transport.py", line 465, in start_client
+    raise e
+EOFError
+```
+对应 ssh 信息
+```
+[root@meetbill bin]# ssh 192.168.1.29 "date"
+Connection closed by 192.168.1.29
+```
+要连接的主机禁止 root 用户密码登陆时会出现此情况
