@@ -26,6 +26,7 @@ xbatch 最终状态希望是个绿色包，无需其他依赖，目前主要是 
 > * [配置](https://github.com/BillWang139967/xbatch/wiki/config)
 > * [使用说明](https://github.com/BillWang139967/xbatch/wiki/funtion)
 > * [应用](https://github.com/BillWang139967/xbatch/wiki/app)
+> * [日常错误提示](https://github.com/BillWang139967/xbatch/wiki/err_tip)
 > * [todo](https://github.com/BillWang139967/xbatch/wiki/todo)
 
 ## 4 部署平台演变
