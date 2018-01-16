@@ -1,7 +1,14 @@
 ## 日常错误提示
 
-## 执行命令时返回错误
-### key not match
+<!-- vim-markdown-toc GFM -->
+* [1 执行命令时返回错误](#1-执行命令时返回错误)
+    * [1.1 key not match](#11-key-not-match)
+    * [1.2 EOFError](#12-eoferror)
+
+<!-- vim-markdown-toc -->
+
+## 1 执行命令时返回错误
+### 1.1 key not match
 
 ```
 Traceback (most recent call last):
@@ -29,7 +36,7 @@ Host key verification failed.
 ```
 ~/.ssh/known_hosts 对应机器的 公钥发生变化，将此文件中的对应机器的记录删除即可
 
-### EOFError
+### 1.2 EOFError
 ```
 Traceback (most recent call last):
   File "/usr/bin/xb", line 231, in SSH_cmd_silent
