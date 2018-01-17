@@ -7,6 +7,7 @@
         * [download](#download)
     * [2.2 交互模式](#22-交互模式)
     * [2.3 二次开发接口](#23-二次开发接口)
+        * [配置主机 hosts 文件](#配置主机-hosts-文件)
         * [执行命令](#执行命令)
         * [上传文件](#上传文件)
 
@@ -41,7 +42,15 @@ Usage:xb get remote_file local_dir
 Usage:xb cmd
 
 ### 2.3 二次开发接口
+#### 配置主机 hosts 文件
+> * 清空配置
+>   * xb hosts init
+> * 获取配置 
+>   * xb hosts get 
+> * 添加配置
+>   * xb hosts set host_group "127.0.0.1 127.0.0.2" root 22
 
+日志在 /var/log/xbatch/xbatch_arch.log  日志在`------------` 之间
 #### 执行命令
 
 操作实例:`xb arch_ssh hosts commands`
@@ -65,6 +74,8 @@ hosts 为主机 IP 或者主机组
     ]
 }
 ```
+
+日志在 /var/log/xbatch/xbatch_arch.log  日志在`============` 之间
 #### 上传文件
 
 操作实例:`xb arch_ssh hosts commands`
@@ -88,3 +99,5 @@ hosts 为主机 IP 或者主机组
     ]
 }
 ```
+日志在 /var/log/xbatch/xbatch_arch.log  日志在`############` 之间
+
