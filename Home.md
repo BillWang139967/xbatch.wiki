@@ -23,11 +23,13 @@ xbatch 最终状态希望是个绿色包，无需其他依赖，目前主要是 
 
 ## 3 使用手册
 > * [安装](https://github.com/BillWang139967/xbatch/wiki/install)
-> * [配置](https://github.com/BillWang139967/xbatch/wiki/config)
-> * [使用说明](https://github.com/BillWang139967/xbatch/wiki/funtion)
-> * [应用](https://github.com/BillWang139967/xbatch/wiki/app)
-> * [日常错误提示](https://github.com/BillWang139967/xbatch/wiki/err_tip)
+> * 使用
+>   * [配置](https://github.com/BillWang139967/xbatch/wiki/config)
+>   * [使用手册](https://github.com/BillWang139967/xbatch/wiki/funtion)
+>   * [日常错误提示](https://github.com/BillWang139967/xbatch/wiki/err_tip)
 > * [todo](https://github.com/BillWang139967/xbatch/wiki/todo)
+> * 其他
+>   * [jq 使用手册--shell 中对 json 处理](https://github.com/BillWang139967/xbatch/wiki/jq) 
 
 ## 4 部署平台演变
 > * [部署平台演变](https://github.com/BillWang139967/xbatch/wiki/platform)
