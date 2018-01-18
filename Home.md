@@ -30,3 +30,4 @@ xbatch 最终状态希望是个绿色包，无需其他依赖，目前主要是 
 > * [todo](https://github.com/BillWang139967/xbatch/wiki/todo)
 
 ## 4 部署平台演变
+> * [部署平台演变](https://github.com/BillWang139967/xbatch/wiki/platform)
